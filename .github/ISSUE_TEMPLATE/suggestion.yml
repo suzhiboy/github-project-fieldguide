@@ -1,0 +1,25 @@
+name: Catalog suggestion
+description: Suggest an entry or correct an existing one. English and 简体中文 welcome.
+title: "[Catalog]: "
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Original repository or broken link
+      description: Link to the upstream GitHub repository or to the entry that needs fixing.
+    validations:
+      required: true
+  - type: textarea
+    id: task
+    attributes:
+      label: First task to try
+      description: Give one small task that shows what the project does well.
+    validations:
+      required: true
+  - type: textarea
+    id: caveat
+    attributes:
+      label: Tradeoff or prerequisite
+      description: What setup, license, permission, or gotcha should a reader check first?
+    validations:
+      required: true
