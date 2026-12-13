@@ -1,11 +1,13 @@
 # GitHub 项目实用指南
 
-[English](README.md) · **简体中文** · [结构化索引](projects.json)
+[English](README.md) · **简体中文** · [实战手册](docs/cookbook.zh-CN.md) · [结构化索引](projects.json)
 
 ![28 个精选项目，分为 7 类](assets/fieldguide.svg)
 
 
 精选 28 个项目，分成 7 类。每个条目都回答两件事：**你可以先拿它做什么？用之前要留意什么？**
+
+**新增：[实战手册](docs/cookbook.zh-CN.md)** 为每个项目提供安装步骤、可复制命令和 6 个组合工作流。
 
 ## 不知道从哪开始？
 

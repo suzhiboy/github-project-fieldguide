@@ -1,10 +1,12 @@
 # GitHub Project Field Guide
 
-**English** · [简体中文](README.zh-CN.md) · [JSON index](projects.json)
+**English** · [简体中文](README.zh-CN.md) · [Cookbook](docs/cookbook.md) · [JSON index](projects.json)
 
 ![GitHub Project Field Guide: 28 projects across 7 categories](assets/fieldguide.svg)
 
 **28 projects in 7 categories.** Find a tool for the job, try a small example, and know what to check before you rely on it. A bilingual catalog of CLI tools, testing frameworks, local AI, data tools, and more.
+
+**New: [Cookbook](docs/cookbook.md)** has install steps, copy-paste commands, and six combined workflows for every project.
 
 ## Start with a task
 
